@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Dining room placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0c0f"/>
+      <stop offset="1" stop-color="#161923"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5b53a"/>
+      <stop offset="1" stop-color="#ff7a45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g opacity=".55">
+    <rect x="120" y="160" width="960" height="520" rx="38" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.10)" stroke-width="2"/>
+    <rect x="190" y="230" width="820" height="120" rx="26" fill="rgba(0,0,0,.26)" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+    <rect x="190" y="388" width="820" height="220" rx="26" fill="rgba(0,0,0,.22)" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+    <path d="M220 260h760" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M220 420h760" stroke="rgba(244,246,251,.22)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="260" cy="520" r="46" fill="rgba(245,181,58,.10)"/>
+    <circle cx="440" cy="520" r="46" fill="rgba(255,122,69,.10)"/>
+    <circle cx="620" cy="520" r="46" fill="rgba(245,181,58,.10)"/>
+    <circle cx="800" cy="520" r="46" fill="rgba(255,122,69,.10)"/>
+  </g>
+  <text x="140" y="118" fill="rgba(244,246,251,.70)" font-family="Poppins, Arial, sans-serif" font-size="28" letter-spacing="2">DINING ROOM</text>
+</svg>

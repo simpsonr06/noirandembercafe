@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Noir & Ember Café — coffee and brunch questions, catering, after-hours events, opening hours, and location." />
+    <title>Noir & Ember Café | Contact</title>
+    <meta name="theme-color" content="#0b0c0f" />
+    <link rel="canonical" href="http://localhost:5173/contact.html" />
+    <meta property="og:title" content="Noir & Ember — Contact & Reservations" />
+    <meta property="og:description" content="Reservations, private events, catering, hours, and location." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/logo.svg" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="brand" href="index.html">
+            <img src="assets/logo.svg" alt="Noir & Ember" width="34" height="34" />
+            <span>Noir &amp; Ember</span>
+          </a>
+
+          <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+
+          <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+          </div>
+
+          <div class="nav-cta">
+            <a class="btn btn-ghost" href="contact.html">Contact</a>
+            <a class="btn btn-primary" href="#reservation">Order ahead</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero reveal">
+        <div class="container">
+          <div class="kicker">Contact</div>
+          <h1 style="margin:10px 0 0; font-size:clamp(2rem, 3.4vw, 3rem); line-height:1.06;">
+            Coffee, events, and questions — we’re here
+          </h1>
+          <p class="lead" style="margin-top:12px;">
+            Use the form for general inquiries, catering, and after‑hours events. For same‑day changes, call us directly.
+          </p>
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="reservation">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="kicker">Contact form</div>
+              <h2 class="h2">Send a message</h2>
+              <p class="lead">We typically respond within one business day.</p>
+            </div>
+            <div class="pill"><span class="dot" aria-hidden="true"></span> For reservations: add party size + preferred time</div>
+          </div>
+
+          <div class="contact-grid">
+            <form class="card form" data-contact-form>
+              <div class="kicker">Inquiry</div>
+              <div class="field">
+                <label for="type">Type</label>
+                <select id="type" name="type" required>
+                <option value="reservation" selected>Table / laptop spot</option>
+                <option value="private-event">After‑hours event</option>
+                  <option value="catering">Catering</option>
+                  <option value="general">General question</option>
+                </select>
+                <div class="helper">Pick the closest match so we route it quickly.</div>
+              </div>
+
+              <div class="grid grid-3" style="margin-top:12px;">
+                <div class="field" style="margin-top:0;">
+                  <label for="date">Date</label>
+                  <input id="date" name="date" type="date" />
+                </div>
+                <div class="field" style="margin-top:0;">
+                  <label for="time">Time</label>
+                  <input id="time" name="time" type="time" />
+                </div>
+                <div class="field" style="margin-top:0;">
+                  <label for="party">Party size</label>
+                  <input id="party" name="party" type="number" min="1" step="1" placeholder="2" />
+                </div>
+              </div>
+
+              <div class="divider"></div>
+              <div class="kicker">Your details</div>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" required placeholder="Your full name" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 (555) 123-4567" />
+                <div class="helper">Optional, but recommended for reservations and event requests.</div>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell us what you’re planning (date, time, party size, notes)..."></textarea>
+              </div>
+
+              <div class="error" data-form-error aria-live="polite"></div>
+              <p class="form-note">This demo form doesn’t send email (no backend). It simulates a successful submit.</p>
+              <div style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;">
+                <button class="btn btn-primary" type="submit">Send Message</button>
+                <a class="btn" href="tel:+15551234567">Call +1 (555) 123-4567</a>
+              </div>
+            </form>
+
+            <div class="card card-pad">
+              <div class="kicker">Business info</div>
+              <h3 style="margin-top:8px;">Noir &amp; Ember</h3>
+              <p class="muted" style="margin-top:10px;">
+                Address: 88 Ember Street, Downtown<br />
+                Phone: <a href="tel:+15551234567">+1 (555) 123-4567</a><br />
+                Email: <a href="mailto:hello@noirembers.example">hello@noirembers.example</a>
+              </p>
+              <div class="divider"></div>
+              <h4 style="margin:0;">Opening hours</h4>
+              <p class="muted" style="margin-top:10px;">
+                Mon–Thu: 5pm – 10pm<br />
+                Fri–Sat: 5pm – 11pm<br />
+                Sun: 5pm – 9pm
+              </p>
+              <div class="divider"></div>
+              <div class="pill"><span class="dot" aria-hidden="true"></span> Parking nearby • Public transit close</div>
+              <div style="margin-top:14px;">
+                <a class="btn" href="services.html">Private events &amp; catering</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;" class="map" aria-label="Map">
+            <iframe
+              title="Noir & Ember location map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8354345093726!2d144.95373531531676!3d-37.8162799797517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d7b3d1b7d6b0!2sRestaurant!5e0!3m2!1sen!2sus!4v1660000000000">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="index.html">
+              <img src="assets/logo.svg" alt="" width="34" height="34" />
+              <span>Noir &amp; Ember</span>
+            </a>
+            <p class="muted" style="margin-top:10px; max-width:52ch;">
+              Premium, modern dining in a dark, warm-gold ambiance. Seasonal cuisine, crafted cocktails, and attentive hospitality.
+            </p>
+            <div class="social" aria-label="Social links">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="2"/>
+                  <path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M14 8h2V5h-2a4 4 0 0 0-4 4v3H8v3h2v7h3v-7h2.2l.8-3H13V9a1 1 0 0 1 1-1Z" fill="currentColor"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="X / Twitter">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M18 2h3l-7.2 8.2L22 22h-6l-4.7-6.2L5.8 22H2l7.8-8.9L2 2h6l4.3 5.7L18 2Z" fill="currentColor"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4>Quick links</h4>
+            <p><a href="about.html">About</a></p>
+            <p><a href="services.html">Services</a></p>
+            <p><a href="gallery.html">Gallery</a></p>
+            <p><a href="contact.html">Contact</a></p>
+          </div>
+
+          <div>
+            <h4>Opening hours</h4>
+            <p>Mon–Thu: 5pm – 10pm</p>
+            <p>Fri–Sat: 5pm – 11pm</p>
+            <p>Sun: 5pm – 9pm</p>
+          </div>
+
+          <div>
+            <h4>Visit</h4>
+            <p>88 Ember Street, Downtown</p>
+            <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+            <p><a href="mailto:hello@noirembers.example">hello@noirembers.example</a></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> Noir &amp; Ember. All rights reserved.</span>
+          <span class="muted">Designed for speed • Mobile-first • SEO-friendly</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
